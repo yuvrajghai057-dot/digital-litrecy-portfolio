@@ -48,4 +48,4 @@ Digital tool proficiency (GitHub, Google Docs, Canva, LinkedIn, ResearchGate) Pr
 
 Contact
 
-LinkedIn: - GitHub:  Institution: VIT Bhopal University, India
+LinkedIn:https://www.linkedin.com/in/yuvraj-ghai-584b26376/ - GitHub:https://github.com/yuvrajghai057-dot  Institution: VIT Bhopal University, India
